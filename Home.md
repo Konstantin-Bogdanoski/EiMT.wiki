@@ -6,8 +6,16 @@ Do not copy and claim the repository data as **your own.**
 
 ![You, when you found this repo](https://i.kym-cdn.com/entries/icons/original/000/028/663/cover2.jpg)
 
-Laboratory Exercise 1: Spring and Thymeleaf introduction - **COMPLETED** (_soon to be customized and updated_)
+***
 
+Laboratory Exercise 1: Spring and Thymeleaf introduction - **COMPLETED**
+
+_The branch **correctSpringTemplate** has better file organisation and is overall a **better solution**, if it is harder for you to understand that branch, remain on the **master** branch. If you forked the repo and made updates (made it better), feel free to request a **pull**. I will review it and maybe append it._
+
+**The github version is the current version of all files that I have (I keep it up to date)**
+
+***
 Laboratory Exercise 2: **TBD**
 
+***
 Laboratory Exercise 3: **TBD**
