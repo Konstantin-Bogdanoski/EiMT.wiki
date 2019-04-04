@@ -15,6 +15,7 @@ _The branch **correctSpringTemplate** has better file organisation and is overal
 _**Update:** The branch **correctSpringTemplate** has been merged with master, therefore it no longer exists. Lab01 has been completed and no further updates will be made, unless specified._
 
 **The github version is the current version of all files that I have (I keep it up to date)**
+
 **Thank you for using my repo**
 ***
 Laboratory Exercise 2: **TBD**
