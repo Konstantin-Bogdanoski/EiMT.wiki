@@ -8,17 +8,19 @@ Do not copy and claim the repository data as **your own.**
 
 ***
 
-Laboratory Exercise 1: Spring and Thymeleaf introduction - **COMPLETED**
+## Laboratory Exercise 1: Spring and Thymeleaf introduction - **COMPLETED**
 
-_The branch **correctSpringTemplate** has better file organisation and is overall a **better solution**, if it is harder for you to understand that branch, remain on the **master** branch. If you forked the repo and made updates (made it better), feel free to request a **pull**. I will review it and maybe merge it._
+The branch **correctSpringTemplate** has better file organisation and is overall a **better solution**, if it is harder for you to understand that branch, remain on the **master** branch. If you forked the repo and made updates (made it better), feel free to request a **pull**. I will review it and maybe merge it.
 
-_**Update:** The branch **correctSpringTemplate** has been merged with master, therefore it no longer exists. Lab01 has been completed and no further updates will be made, unless specified._
+_**UPDATE:** The branch **correctSpringTemplate** has been merged with **master**, therefore it no longer exists. Lab01 has been completed and no further updates will be made, unless specified._
 
-**The github version is the current version of all files that I have (I keep it up to date)**
-
-**Thank you for using my repo**
-***
-Laboratory Exercise 2: **TBD**
+>**The github version is the current version of all files that I have (I keep it up to date)**
 
 ***
-Laboratory Exercise 3: **TBD**
+## Laboratory Exercise 2: **TBD**
+
+***
+## Laboratory Exercise 3: **TBD**
+
+
+# Thank you for using my repo! 👌 
