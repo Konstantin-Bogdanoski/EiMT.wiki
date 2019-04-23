@@ -17,7 +17,8 @@ _**UPDATE:** The branch **correctSpringTemplate** has been merged with **master*
 >**The github version is the current version of all files that I have (I keep it up to date)**
 
 ***
-## Laboratory Exercise 2: **TBD**
+## Laboratory Exercise 2: 
+This exercise is a successor to Lab01, and so it will continue where Lab01 left off. It will continue as a new branch off the master branch (`master>Lab02_DB`), so that you can still access Exercise 01 without using Exercise 02
 
 ***
 ## Laboratory Exercise 3: **TBD**
