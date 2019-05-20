@@ -21,7 +21,7 @@ _**UPDATE:** The branch **correctSpringTemplate** has been merged with **master*
 This exercise is a successor to Lab01, and so it will continue where Lab01 left off. It will continue as a new branch off the master branch (`master>Lab02_DB`), so that you can still access Exercise 01 without using Exercise 02
 
 ***
-## Laboratory Exercise 3: **TBD**
+## Laboratory Exercise 3: Implemented in the project. The exercise is using the Sprite Payment service and is fully integrated into the project.
 
 
 # Thank you for using my repo! 👌 
