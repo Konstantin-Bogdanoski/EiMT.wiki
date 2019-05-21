@@ -20,6 +20,9 @@ _**UPDATE:** The branch **correctSpringTemplate** has been merged with **master*
 ## Laboratory Exercise 2: 
 This exercise is a successor to Lab01, and so it will continue where Lab01 left off. It will continue as a new branch off the master branch (`master>Lab02_DB`), so that you can still access Exercise 01 without using Exercise 02
 
+
+_**UPDATE:** The branch **Lab02_DB** has been merged with **master**, therefore it no longer exists. EiMT_Lab2019 has been completed and no further updates will be made, unless specified._
+
 ***
 ## Laboratory Exercise 3: 
 Implemented in the project. The exercise is using the Sprite Payment service and is fully integrated into the project.
